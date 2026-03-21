@@ -53,5 +53,6 @@ site/
  .idea/
  .vscode/
 
- #temp-files
- ~$*
+ # office-temp-files
+~$*
+**/~$*
