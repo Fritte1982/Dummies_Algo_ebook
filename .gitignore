@@ -56,3 +56,6 @@ site/
  # office-temp-files
 ~$*
 **/~$*
+
+# own notes docx
+notes.docx
